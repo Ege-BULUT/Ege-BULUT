@@ -10,7 +10,7 @@
     <td align="left"><a href="https://www.huawei.com/en/"><i>Huawei</i></a></td>
   </tr>
   <tr>
-    <td align="right">"<b>AI Solution architect</b>"</td>
+    <td align="right">"<b>AI Solution Architect</b>"</td>
     <td align="center">if you are from</td>
     <td align="left"><a href="https://www.qit.codes/"><i>.QIT</i></a></td>
   </tr>
