@@ -31,7 +31,7 @@
 <h3 align="center">Connect with me:</h3>
 
 <p align="center">
-<a href="https://egebulut.vercel.app" target="_blank">
+<a href="https://egebulut-v2.vercel.app" target="_blank">
   <img src="https://img.shields.io/badge/🌐_Portfolio-egebulut.vercel.app-8B5CF6?style=for-the-badge" alt="portfolio" />
 </a>
 </p>
