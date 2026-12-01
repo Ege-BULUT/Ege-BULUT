@@ -38,29 +38,44 @@
 
 <h3 align="center"> News </h3>
 
-<p align="center">
-<a href="[Our Game Studio is Established!](https://kabutogames.vercel.app/)" target="_blank">
+<table align="center" border="0">
+  <tr>
+    <td><a href="[Our Game Studio is Established!](https://kabutogames.vercel.app/)" target="_blank">
   <img src="https://img.shields.io/badge/🟣_Oyun Stüdyomuz-KabutoGames-F68B5C?style=for-the-badge" alt="portfolio" />
 </a>
-<a href="[Desert Fortress is almost Out!!](https://kabutogames.vercel.app/desertfortress/)" target="_blank">
-  <img src="https://img.shields.io/badge/🟣_Yerli FPS Oyunumuz-Desert Fortress-aa2222?style=for-the-badge" alt="portfolio" />
-</a>
-<a href="[New Private Server 12Legend2!!](https://12Legend2.vercel.app/)" target="_blank">
-  <img src="https://img.shields.io/badge/🟣_Private MMORPG Server-12 Legend 2-2b1c4c?style=for-the-badge" alt="portfolio" />
-</a>
-</p>
-
-<p align="center">
-<a href="[OldSchool Web Games!](https://thatonegame.vercel.app/)" target="_blank">
+</td>
+    <td align="right">
+      <a href="[OldSchool Web Games!](https://thatonegame.vercel.app/)" target="_blank">
   <img src="https://img.shields.io/badge/🟢_Web oyunlarım-ThatOneGame-CCCC44?style=for-the-badge" alt="portfolio" />
 </a>
-<a href="[Decision Model Plays Minecraft !!](https://jevcraft.vercel.app/desertfortress/)" target="_blank">
+    </td>
+  </tr>
+
+  
+  <tr>
+    <td><a href="[New Private Server 12Legend2!!](https://12Legend2.vercel.app/)" target="_blank">
+  <img src="https://img.shields.io/badge/🟣_Private MMORPG Server-12 Legend 2-2b1c4c?style=for-the-badge" alt="portfolio" />
+</a></td>  
+    <td align="right">
+      <a href="[Decision Model Plays Minecraft !!](https://jevcraft.vercel.app/desertfortress/)" target="_blank">
   <img src="https://img.shields.io/badge/🟢_Minecraft oynayan AI-JevCraft-33aa33?style=for-the-badge" alt="portfolio" />
 </a>
-<a href="[Oyunlar oynayan yapay zeka !!](https://jev-play-games.vercel.app/)" target="_blank">
+    </td>
+  </tr>
+
+  
+  <tr>
+    <td><a href="[Desert Fortress is almost Out!!](https://kabutogames.vercel.app/desertfortress/)" target="_blank">
+  <img src="https://img.shields.io/badge/🟣_Yerli FPS Oyunumuz-Desert Fortress-aa2222?style=for-the-badge" alt="portfolio" />
+</a></td>  
+    <td align="right">
+      <a href="[Oyunlar oynayan yapay zeka !!](https://jev-play-games.vercel.app/)" target="_blank">
   <img src="https://img.shields.io/badge/🟢_Oyunlar Oynayan YapayZeka-Jev Play Games-CC44CC?style=for-the-badge" alt="portfolio" />
 </a>
-</p>
+    </td>
+  </tr>
+</table>
+
 
 <p align="center">
 <a href="https://linkedin.com/in/egebulut" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="egebulut" height="30" width="40" /></a>
