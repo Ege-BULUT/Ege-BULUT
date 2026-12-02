@@ -57,7 +57,7 @@
   <img src="https://img.shields.io/badge/🟣_Private MMORPG Server-12 Legend 2-2b1c4c?style=for-the-badge" alt="portfolio" />
 </a></td>  
     <td align="right">
-      <a href="https://jevcraft.vercel.app/desertfortress/" target="_blank">
+      <a href="https://jevcraft.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/🟢_Minecraft oynayan AI-JevCraft-33aa33?style=for-the-badge" alt="portfolio" />
 </a>
     </td>
