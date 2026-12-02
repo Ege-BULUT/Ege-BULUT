@@ -57,7 +57,7 @@
   <img src="https://img.shields.io/badge/🟣_Private MMORPG Server-12 Legend 2-2b1c4c?style=for-the-badge" alt="portfolio" />
 </a></td>  
     <td align="right">
-      <a href="[Decision Model Plays Minecraft !!](https://jevcraft.vercel.app/desertfortress/)" target="_blank">
+      <a href="https://jevcraft.vercel.app/desertfortress/" target="_blank">
   <img src="https://img.shields.io/badge/🟢_Minecraft oynayan AI-JevCraft-33aa33?style=for-the-badge" alt="portfolio" />
 </a>
     </td>
@@ -65,11 +65,11 @@
 
   
   <tr>
-    <td><a href="[Desert Fortress is almost Out!!](https://kabutogames.vercel.app/desertfortress/)" target="_blank">
+    <td><a href="https://kabutogames.vercel.app/desertfortress/" target="_blank">
   <img src="https://img.shields.io/badge/🟣_Yerli FPS Oyunumuz-Desert Fortress-aa2222?style=for-the-badge" alt="portfolio" />
 </a></td>  
     <td align="right">
-      <a href="[Oyunlar oynayan yapay zeka !!](https://jev-play-games.vercel.app/)" target="_blank">
+      <a href="https://jev-play-games.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/🟢_Oyunlar Oynayan YapayZeka-Jev Play Games-CC44CC?style=for-the-badge" alt="portfolio" />
 </a>
     </td>
