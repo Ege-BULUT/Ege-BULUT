@@ -40,12 +40,12 @@
 
 <table align="center" border="0">
   <tr>
-    <td><a href="[Our Game Studio is Established!](https://kabutogames.vercel.app/)" target="_blank">
+    <td><a href="https://kabutogames.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/🟣_Oyun Stüdyomuz-KabutoGames-F68B5C?style=for-the-badge" alt="portfolio" />
 </a>
 </td>
     <td align="right">
-      <a href="[OldSchool Web Games!](https://thatonegame.vercel.app/)" target="_blank">
+      <a href="https://thatonegame.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/🟢_Web oyunlarım-ThatOneGame-CCCC44?style=for-the-badge" alt="portfolio" />
 </a>
     </td>
@@ -53,7 +53,7 @@
 
   
   <tr>
-    <td><a href="[New Private Server 12Legend2!!](https://12Legend2.vercel.app/)" target="_blank">
+    <td><a href="https://12Legend2.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/🟣_Private MMORPG Server-12 Legend 2-2b1c4c?style=for-the-badge" alt="portfolio" />
 </a></td>  
     <td align="right">
